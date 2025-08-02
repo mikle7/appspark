@@ -31,7 +31,7 @@ export default function Form({
       <motion.div variants={itemVariants}>
         <Input
           type="text"
-          placeholder="Your Name"
+          placeholder="First name"
           value={name}
           onChange={handleNameChange}
           className="h-12 text-base"
@@ -40,7 +40,7 @@ export default function Form({
       <motion.div variants={itemVariants}>
         <Input
           type="email"
-          placeholder="Your Email Address"
+          placeholder="Best email for instant access"
           value={email}
           onChange={handleEmailChange}
           className="h-12 text-base"
@@ -54,13 +54,13 @@ export default function Form({
           iconPlacement="right"
           className="mt-2 h-12 w-full bg-primary text-base font-semibold text-primary-foreground hover:bg-primary/90"
           disabled={loading}>
-          {loading ? "Joining..." : "Join the Waitlist"}
+          {loading ? "Getting Access..." : "Get Early Access"}
         </EnhancedButton>
       </motion.div>
       <motion.div
         variants={itemVariants}
         className="mt-2 text-center text-sm text-muted-foreground">
-        <p>We&apos;ll never spam you. Unsubscribe anytime.</p>
+        <p>Join 2,500+ founders building their dreams. No spam, unsubscribe anytime.</p>
       </motion.div>
     </motion.div>
   );

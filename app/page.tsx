@@ -4,6 +4,7 @@ import Features from "@/components/features";
 import Footer from "@/components/footer";
 import Form from "@/components/form";
 import Hero from "@/components/hero";
+import PainPoints from "@/components/pain-points";
 import Questionnaire from "@/components/questionnaire";
 import Particles from "@/components/ui/particles";
 import { QuestionnaireData } from "@/types/questionnaire";
@@ -149,10 +150,10 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             className="mb-8 text-center">
             <h2 className="mb-2 text-3xl font-bold text-foreground">
-              Tell us what you&apos;re building and where you&apos;re at
+              Help us customize AppSpark for your specific situation
             </h2>
             <p className="text-lg text-muted-foreground">
-              We&apos;ll tailor App Spark to you.
+              6 quick questions to tailor your blueprint to your exact needs and industry
             </p>
           </motion.div>
 
@@ -184,6 +185,8 @@ export default function Home() {
           loading={loading}
         />
 
+        <PainPoints />
+
         <Features />
 
         <motion.div
@@ -192,11 +195,11 @@ export default function Home() {
           transition={{ delay: 0.5 }}
           className="text-center">
           <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-            🚀 Get Early Access — Join the Waitlist
+            🚀 Ready to Build Your Payment-Ready App?
           </h2>
           <p className="mb-8 max-w-2xl text-lg text-muted-foreground">
-            Be the first to know when App Spark launches. Get exclusive early
-            access and special pricing.
+            Join 2,500+ founders who are escaping no-code limitations. Get early access
+            and save $40K+ on development costs.
           </p>
         </motion.div>
 

@@ -7,9 +7,32 @@ import "./globals.css";
 const FigtreeFont = Figtree({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "AppSpark",
+  title: "AppSpark - Turn Your App Idea Into a Payment-Ready Business in Just One Day",
   description:
-    "App Spark is a course and toolkit for non-technical founders who want to turn ideas into real, working apps. Learn just enough code and how to use AI to build your MVP fast, without spending tens of thousands on developers.",
+    "Skip the $50K+ development costs. Our proven AI-powered template gets non-technical founders from idea to deployed app accepting payments — fast. Join 2,500+ founders who escaped no-code limitations.",
+  keywords: "app development for non-technical founders, build apps with AI, MVP development course, no-code alternative, AI coding course, startup app development",
+  openGraph: {
+    title: "AppSpark - Turn Your App Idea Into a Payment-Ready Business",
+    description: "Skip the $50K+ development costs. AI-powered template for non-technical founders.",
+    url: "https://appspark.ai", // Update this to your actual domain
+    siteName: "AppSpark",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 1280,
+        height: 832,
+        alt: "AppSpark - AI-powered app development for founders",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AppSpark - Turn Your App Idea Into a Payment-Ready Business",
+    description: "Skip the $50K+ development costs. AI-powered template for non-technical founders.",
+    images: ["/twitter-image.png"],
+  },
 };
 
 export default function RootLayout({
@@ -19,19 +42,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
-      <meta property="og:image" content="/opengraph-image.png" />
-      <meta property="og:image:type" content="image/png" />
-      <meta property="og:image:width" content="1280" />
-      <meta property="og:image:height" content="832" />
-      <meta property="og:site_name" content="AppSpark" />
-      <meta
-        property="og:url"
-        content="https://nextjs-notion-waitlist.vercel.app/"
-      />
-      <meta name="twitter:image" content="/twitter-image.png" />
-      <meta name="twitter:image:type" content="image/png" />
-      <meta name="twitter:image:width" content="1280" />
-      <meta name="twitter:image:height" content="832" />
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta charSet="utf-8" />
+      </head>
       <body className={FigtreeFont.className}>
         {children}
         <Toaster richColors position="top-center" />

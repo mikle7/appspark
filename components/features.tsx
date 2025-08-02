@@ -3,11 +3,12 @@ import { motion } from "framer-motion";
 import { CheckCircle } from "lucide-react";
 
 const features = [
-  "Use AI to write and understand code",
-  "Learn the fundamentals of web/app development",
-  "Build and launch a working MVP you actually own",
-  "Save $40k+ you'd spend hiring devs or agencies",
-  "Validate your idea and get users fast",
+  "Go from idea to payment-accepting app in 24 hours (not 6+ months)",
+  "Own your source code completely — modify, scale, and customize without limits",
+  "Use AI as your coding partner to build 10x faster than traditional development",
+  "Save $40K-$100K+ you'd waste on developers or agencies",
+  "Break free from no-code limitations and monthly platform fees forever",
+  "Deploy a professional MVP that actually converts visitors to customers",
 ];
 
 export default function Features() {
@@ -19,7 +20,7 @@ export default function Features() {
       animate="visible">
       <motion.div variants={itemVariants}>
         <h2 className="mb-8 text-center text-2xl font-bold text-foreground sm:text-3xl">
-          ✅ You&apos;ll Learn How To:
+          ✅ What You&apos;ll Achieve:
         </h2>
       </motion.div>
 

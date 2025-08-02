@@ -39,17 +39,19 @@ export default function Hero({
       </motion.div>
 
       <motion.div variants={itemVariants}>
-        <TextBlur
-          className="text-4xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl"
-          text="Build Your App. Learn Just Enough Code. Use AI the Smart Way."
-          duration={1.2}
-        />
+        <h1>
+          <TextBlur
+            className="text-4xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl"
+            text="Turn Your App Idea Into a Payment-Ready Business in Just One Day"
+            duration={1.2}
+          />
+        </h1>
       </motion.div>
 
       <motion.div variants={itemVariants}>
         <TextBlur
           className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground sm:text-xl lg:text-2xl"
-          text="App Spark is a course and toolkit for non-technical founders who want to turn ideas into real, working apps — fast, without spending tens of thousands on developers."
+          text="Skip the $50K+ development costs. Our proven AI-powered template gets non-technical founders from idea to deployed app accepting payments — fast."
           duration={1.5}
         />
       </motion.div>
@@ -57,7 +59,7 @@ export default function Hero({
       <motion.div variants={itemVariants}>
         <TextBlur
           className="mx-auto max-w-2xl text-base font-medium text-muted-foreground sm:text-lg"
-          text="We'll teach you just enough code and how to use AI to get from idea → MVP → first customers."
+          text="Join 2,500+ founders who escaped no-code limitations and now own their source code completely."
           duration={1.8}
         />
       </motion.div>
