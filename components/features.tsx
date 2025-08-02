@@ -3,12 +3,12 @@ import { motion } from "framer-motion";
 import { CheckCircle } from "lucide-react";
 
 const features = [
-  "Go from idea to payment-accepting app in 24 hours (not 6+ months)",
-  "Own your source code completely — modify, scale, and customize without limits",
-  "Use AI as your coding partner to build 10x faster than traditional development",
-  "Save $40K-$100K+ you'd waste on developers or agencies",
-  "Break free from no-code limitations and monthly platform fees forever",
-  "Deploy a professional MVP that actually converts visitors to customers",
+  "Speak AI's Language Fluently — Partner with AI as your unlimited development team; you provide the vision, AI handles the heavy lifting",
+  "Own Your Business Completely — Never be trapped by platform limitations again; your code, your data, your rules, your unlimited potential",
+  "Turn Ideas Into Reality in Hours — Bridge the gap between business vision and technical execution; think it, build it, own it",
+  "Gain Strategic Independence — Make competitors irrelevant by moving at the speed of thought instead of the speed of developers",
+  "Build Unlimited Competitive Moats — Create custom solutions that can't be replicated on cookie-cutter platforms; your unique advantage",
+  "Command Technology Instead of Being Commanded — Join the 1% of entrepreneurs who understand enough code to never be limited by what others say is possible",
 ];
 
 export default function Features() {
@@ -20,7 +20,7 @@ export default function Features() {
       animate="visible">
       <motion.div variants={itemVariants}>
         <h2 className="mb-8 text-center text-2xl font-bold text-foreground sm:text-3xl">
-          ✅ What You&apos;ll Achieve:
+          🚀 The Business Superpowers You&apos;ll Unlock:
         </h2>
       </motion.div>
 

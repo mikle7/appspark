@@ -150,10 +150,10 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             className="mb-8 text-center">
             <h2 className="mb-2 text-3xl font-bold text-foreground">
-              Help us customize AppSpark for your specific situation
+              Help us customize your strategic coding blueprint for your specific business situation
             </h2>
             <p className="text-lg text-muted-foreground">
-              6 quick questions to tailor your blueprint to your exact needs and industry
+              6 quick questions to tailor your 'just enough code' roadmap to your exact industry and goals
             </p>
           </motion.div>
 
@@ -195,11 +195,10 @@ export default function Home() {
           transition={{ delay: 0.5 }}
           className="text-center">
           <h2 className="mb-4 text-3xl font-bold text-foreground sm:text-4xl">
-            🚀 Ready to Build Your Payment-Ready App?
+            🚀 Ready to Gain Business Superpowers Through Strategic Code?
           </h2>
           <p className="mb-8 max-w-2xl text-lg text-muted-foreground">
-            Join 2,500+ founders who are escaping no-code limitations. Get early access
-            and save $40K+ on development costs.
+            Join 2,500+ entrepreneurs who escaped platform dependency. Get early access to the system that turns 'just enough code' into unlimited business potential.
           </p>
         </motion.div>
 

@@ -32,7 +32,7 @@ export default function Hero({
         <div className="flex items-center justify-center">
           <div className="flex w-fit items-center justify-center rounded-full border border-primary/30 bg-gradient-to-r from-primary/20 to-accent/20">
             <AnimatedShinyText className="px-6 py-2 font-medium text-primary">
-              <span>🔥 App Spark – Coming Soon!</span>
+              <span>🔥 AppSpark – Master the Language of Business Technology</span>
             </AnimatedShinyText>
           </div>
         </div>
@@ -42,7 +42,7 @@ export default function Hero({
         <h1>
           <TextBlur
             className="text-4xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl"
-            text="Turn Your App Idea Into a Payment-Ready Business in Just One Day"
+            text="Master Just Enough Code to Control Your Business Destiny"
             duration={1.2}
           />
         </h1>
@@ -51,7 +51,7 @@ export default function Hero({
       <motion.div variants={itemVariants}>
         <TextBlur
           className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground sm:text-xl lg:text-2xl"
-          text="Skip the $50K+ development costs. Our proven AI-powered template gets non-technical founders from idea to deployed app accepting payments — fast."
+          text="Stop being held hostage by platforms and developers. Learn the strategic business language that lets you partner with AI to build unlimited, customizable apps you actually own."
           duration={1.5}
         />
       </motion.div>
@@ -59,7 +59,7 @@ export default function Hero({
       <motion.div variants={itemVariants}>
         <TextBlur
           className="mx-auto max-w-2xl text-base font-medium text-muted-foreground sm:text-lg"
-          text="Join 2,500+ founders who escaped no-code limitations and now own their source code completely."
+          text="Join 2,500+ entrepreneurs who discovered that knowing just enough code isn't about becoming a programmer — it's about gaining the business superpower to turn any idea into reality without limits."
           duration={1.8}
         />
       </motion.div>

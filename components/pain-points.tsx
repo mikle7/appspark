@@ -4,24 +4,24 @@ import { X } from "lucide-react";
 
 const painPoints = [
   {
-    title: "$30K-$100K+ Development Costs",
-    description: "Hiring agencies or developers that drain your budget",
+    title: "Platform Dependency Prison",
+    description: "Being held hostage by no-code platforms that control your business, raise prices, and limit your growth",
   },
   {
-    title: "6+ Month Development Cycles", 
-    description: "Waiting endlessly while your competition moves ahead",
+    title: "Developer Bottleneck Hell", 
+    description: "Waiting weeks for simple changes while opportunities slip away because you can't communicate in tech language",
   },
   {
-    title: "No-Code Platform Limitations",
-    description: "Hitting walls you can't break through, paying monthly fees forever",
+    title: "Competitor Speed Disadvantage",
+    description: "Watching others launch faster because they understand the language of technology and can partner with AI effectively",
   },
   {
-    title: "Code You Don't Own",
-    description: "Being trapped by platform lock-in with zero customization control",
+    title: "Innovation Ceiling Frustration",
+    description: "Hitting walls you can't break through because you're locked into someone else's limited vision of what's possible",
   },
   {
-    title: "Missed Market Opportunities",
-    description: "Watching others launch while you're still \"in development\"",
+    title: "Business Control Illusion",
+    description: "Thinking you own your business when platforms control your data, features, and future — one policy change away from disaster",
   },
 ];
 
@@ -34,7 +34,7 @@ export default function PainPoints() {
       animate="visible">
       <motion.div variants={itemVariants}>
         <h2 className="mb-8 text-center text-2xl font-bold text-foreground sm:text-3xl">
-          🚫 Stop Wasting Time and Money on:
+          💔 Why Smart Entrepreneurs Are Trapped:
         </h2>
       </motion.div>
 

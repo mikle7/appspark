@@ -54,13 +54,13 @@ export default function Form({
           iconPlacement="right"
           className="mt-2 h-12 w-full bg-primary text-base font-semibold text-primary-foreground hover:bg-primary/90"
           disabled={loading}>
-          {loading ? "Getting Access..." : "Get Early Access"}
+{loading ? "Joining the Revolution..." : "🔥 Join the Coding Revolution"}
         </EnhancedButton>
       </motion.div>
       <motion.div
         variants={itemVariants}
         className="mt-2 text-center text-sm text-muted-foreground">
-        <p>Join 2,500+ founders building their dreams. No spam, unsubscribe anytime.</p>
+        <p>Join 2,500+ entrepreneurs mastering strategic code. No spam, unsubscribe anytime.</p>
       </motion.div>
     </motion.div>
   );
